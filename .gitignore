@@ -19,6 +19,7 @@ node_modules/
 # Testing
 /coverage
 
+
 # Next.js
 /.next/
 /out/
@@ -29,6 +30,9 @@ next-env.d.ts
 /build
 dist/
 dist
+
+
+.env
 
 # Environment files (comprehensive coverage)
 *token.json*
